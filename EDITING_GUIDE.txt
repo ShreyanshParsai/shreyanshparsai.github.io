@@ -1,0 +1,23 @@
+PORTFOLIO EDITING GUIDE
+
+Main website content is in index.html.
+
+PAGES
+- Publications: data-id="publications". Add new papers inside .publication-list.
+- Certificates: data-id="certificates". Add one .credential-card per certificate.
+- Contact: data-id="contact". Keep this page focused on contact details.
+
+ADDING A CERTIFICATE
+1. Copy the certificate into the certificates folder.
+2. Give it a descriptive filename.
+3. Find data-id="certificates" in index.html.
+4. Duplicate an existing credential-card and edit its year, title and description.
+5. Link the file with href="certificates/your-file-name.pdf".
+6. Replace any pending text with a View certificate link.
+
+See CERTIFICATES_README.txt for a ready-to-copy link example.
+
+ADDING A PUBLICATION
+Find data-id="publications" and duplicate a publication-card inside publication-list. Include the title, publication name/venue, edition or date, and a concise description. Add an external DOI or article link only when you have a verified URL.
+
+Keep the certificates folder alongside index.html when deploying to Netlify.
