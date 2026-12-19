@@ -655,6 +655,18 @@ body:has(section[data-id="hero"].active) #top-status{display:none}
 .spine:after{content:'';position:absolute;inset:0;background:var(--cyan,#cbb895);opacity:0;transform-origin:top;pointer-events:none}
 .spine:has(+ .edu.m-in):after{animation:spineDraw 1.8s cubic-bezier(.3,.6,.2,1) .55s 1 both}
 }
+/* Mobile hero: fill the screen instead of leaving black gaps */
+@media (max-width: 700px) {
+  .photo-cover {
+    height: 100dvh !important;
+    min-height: 100dvh !important;
+  }
+
+  .cover-portrait {
+    object-fit: cover !important;
+    object-position: center 30% !important;
+  }
+}
 </style>
 <style>
 /* Research portfolio: detailed methods live here; Experience remains a concise role index. */
